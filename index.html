@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Các quốc gia trên thế giới</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#000,#1a1a1a,#111);
+            color:#fff;
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+            width:90%;
+            max-width:800px;
+            background:rgba(255,255,255,0.05);
+            border:1px solid rgba(255,255,255,0.1);
+            border-radius:20px;
+            padding:40px;
+            backdrop-filter: blur(10px);
+            box-shadow:0 0 30px rgba(0,0,0,.6);
+        }
+
+        h1{
+            text-align:center;
+            font-size:40px;
+            margin-bottom:40px;
+            color:#ffffff;
+            letter-spacing:2px;
+            text-transform:uppercase;
+        }
+
+        .country-list{
+            display:grid;
+            gap:20px;
+        }
+
+        .country{
+            text-decoration:none;
+            color:white;
+            background:#181818;
+            padding:20px 25px;
+            border-radius:15px;
+            font-size:22px;
+            font-weight:600;
+            transition:.3s;
+            border:1px solid #333;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .country::after{
+            content:"➜";
+            font-size:24px;
+            color:#00d4ff;
+        }
+
+        .country:hover{
+            transform:translateY(-5px);
+            background:#00d4ff;
+            color:#000;
+            box-shadow:0 0 20px rgba(0,212,255,.5);
+        }
+
+        .country:hover::after{
+            color:#000;
+        }
+
+        footer{
+            margin-top:40px;
+            text-align:center;
+            color:#888;
+            font-size:14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Các quốc gia trên thế giới</h1>
+
+    <div class="country-list">
+
+        <a class="country" href="vietnam.html">
+            🇻🇳 Việt Nam
+        </a>
+
+        <a class="country" href="japan.html">
+            🇯🇵 Nhật Bản
+        </a>
+
+    </div>
+
+    <footer>
+        © 2026 - Danh sách các quốc gia trên thế giới
+    </footer>
+
+</div>
+
+</body>
+</html>
